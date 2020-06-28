@@ -3,3 +3,6 @@ MyroomSignLampは[ESP-WROOM-02](http://akizukidenshi.com/catalog/g/gK-12236/)で
 [ESP8266 Web Server with Arduino IDE](https://randomnerdtutorials.com/esp8266-web-server-with-arduino-ide/)  
 [Webブラウザから操作する](https://www.hiramine.com/physicalcomputing/espwroom02/webservercontrol.html)  
 ブラウザから操作するので、同じSSIDのWifiに接続していればパソコンからもスマホからMyroomSignLampにアクセスすることが可能です。[実際に使っているときの様子を動画にまとめました。](https://youtu.be/1Ar7sUHQX8o)
+# MyroomSignLampを作った経緯
+## ビデオ通話中の時に部屋に入ってきてほしくなかったから
+うちでは私の親は特にノックや確認をあんまりせずに部屋に入ったり話かけたりします(たまに確認することもありますが)。普段でしたらそれは特に困ることもなかったので、その状態が続いていました。しかし、最近は授業などでビデオ通話をする機会が増えました。その時に、いつも通りに話しかけながら部屋に入られたりすると、ビデオ通話を一時的にとはいえ中断したり、集中できなかったりするので少し困ります。ただ、親も意地悪でそういうことをしてくるのではなく、入るまで状況がわからないので仕方がないことでもありました。ですのでその問題を解決するために、通話で使うパソコンやスマホから操作できるサインランプ(「ON AIR」や「使用中」など光る看板みたいなもの)を作ることにしました。
